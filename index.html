@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopServer — Высокоскоростные VPS & Выделенные Серверы | От $5/мес</title>
+    <meta name="description" content="Мощные VPS и dedicated серверы на AMD EPYC и NVMe дисках. Активация за 2 минуты, аптайм 99.99%, защита от DDoS. Автоматический запуск без звонков.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Status Bar -->
+    <div class="top-banner">
+        <div class="container top-banner-content">
+            <div class="status-indicator">
+                <span class="pulse-dot"></span>
+                <span>Все системы работают штатно. Аптайм за 30 дней: <strong>99.99%</strong></span>
+            </div>
+            <div class="top-banner-links">
+                <span class="speed-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    <span>Активация сервера: <strong>~90 секунд</strong></span>
+                </span>
+                <span class="divider">|</span>
+                <a href="#ping-test" class="link-muted">Проверить пинг</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="header">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="3" width="20" height="5" rx="1.5" stroke="#00F0FF" stroke-width="2"/>
+                        <rect x="2" y="10" width="20" height="5" rx="1.5" stroke="#00F0FF" stroke-width="2"/>
+                        <rect x="2" y="17" width="20" height="5" rx="1.5" stroke="#00F0FF" stroke-width="2"/>
+                        <circle cx="6" cy="5.5" r="1" fill="#00FF66"/>
+                        <circle cx="6" cy="12.5" r="1" fill="#00FF66"/>
+                        <circle cx="6" cy="19.5" r="1" fill="#00FF66"/>
+                        <circle cx="9" cy="5.5" r="1" fill="#00F0FF"/>
+                        <circle cx="9" cy="12.5" r="1" fill="#00F0FF"/>
+                        <circle cx="9" cy="19.5" r="1" fill="#00F0FF"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Top<span class="accent-text">Server</span></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#configurator" class="nav-link active">Конфигуратор</a>
+                <a href="#tariffs" class="nav-link">Тарифы</a>
+                <a href="#hardware" class="nav-link">Железо</a>
+                <a href="#datacenters" class="nav-link">Дата-центры</a>
+                <a href="#comparison" class="nav-link">Сравнение</a>
+                <a href="#reviews" class="nav-link">Статус & Отзывы</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Currency Selector -->
+                <div class="currency-selector">
+                    <select id="currencySelect" aria-label="Выберите валюту">
+                        <option value="USD" selected>$ USD</option>
+                        <option value="EUR">€ EUR</option>
+                        <option value="RUB">₽ RUB</option>
+                        <option value="KZT">₸ KZT</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-secondary btn-sm open-billing-btn" onclick="openBillingModal()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M13 12H3"/></svg>
+                    <span>Личный кабинет</span>
+                </button>
+
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Открыть меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- FULLSCREEN Hero Section -->
+    <section class="hero-section hero-fullscreen" id="hero">
+        <div class="hero-fullscreen-bg">
+            <img src="hero_globe.jpg" alt="TopServer Global Datacenter Globe" class="fullscreen-globe-img">
+            <div class="fullscreen-overlay-left"></div>
+            <div class="fullscreen-overlay-vignette"></div>
+        </div>
+
+        <div class="hero-bg-grid"></div>
+
+        <div class="container hero-fullscreen-wrapper">
+            <!-- Left Hero Content -->
+            <div class="hero-left-content">
+                <div class="hero-tag">
+                    <span class="tag-pulse"></span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <span>ГЛОБАЛЬНАЯ СЕРВЕРНАЯ ИНФРАСТРУКТУРА</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Революция в скорости.<br>
+                    Мощные VPS & Dedicated <br>
+                    <span class="gradient-text">по всему миру.</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Серверы на базе процессоров AMD EPYC™ 9004 и NVMe PCIe 4.0 накопителей от <strong class="t-cyan">$5/мес</strong>. Активация за 90 секунд, гарантированный аптайм 99.99% и защита от DDoS до 2 Тбит/с.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#configurator" class="btn btn-primary btn-lg glow-effect">
+                        <span>Собрать свой сервер</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <button class="btn btn-outline btn-lg" onclick="openBillingModal()">
+                        <span>Вход в личный кабинет</span>
+                    </button>
+                </div>
+
+                <!-- Micro Floating Badges with SVG Icons -->
+                <div class="hero-floating-badges">
+                    <div class="glass-badge">
+                        <span class="badge-svg-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </span>
+                        <div>
+                            <strong>~90 сек</strong>
+                            <span>Авто-выдача</span>
+                        </div>
+                    </div>
+                    <div class="glass-badge">
+                        <span class="badge-svg-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </span>
+                        <div>
+                            <strong>2 Тбит/с</strong>
+                            <span>Anti-DDoS</span>
+                        </div>
+                    </div>
+                    <div class="glass-badge">
+                        <span class="badge-svg-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3A86FF" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"/></svg>
+                        </span>
+                        <div>
+                            <strong>10 Гбит/с</strong>
+                            <span>Сетевой порт</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Bottom Bar -->
+        <div class="container hero-bottom-bar-container">
+            <div class="hero-metrics">
+                <div class="metric-item">
+                    <div class="metric-value">99.99%</div>
+                    <div class="metric-label">Гарантированный Uptime SLA</div>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <div class="metric-value">&lt; 90 сек</div>
+                    <div class="metric-label">Авто-выдача сервера</div>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <div class="metric-value">10 Гбит/с</div>
+                    <div class="metric-label">Скорость сети на порт</div>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <div class="metric-value">24/7/365</div>
+                    <div class="metric-label">Поддержка (ответ до 15 мин)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Configurator Section (Heart of the Landing Page) -->
+    <section class="section configurator-section" id="configurator">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">СЕРДЦЕ TOPSERVER</div>
+                <h2 class="section-title">Интерактивный конфигуратор тарифа</h2>
+                <p class="section-subtitle">Сконфигурируйте точные параметры под ваши задачи — вы платите только за те ресурсы, которые действительно используете.</p>
+            </div>
+
+            <div class="configurator-card">
+                <div class="config-left">
+
+                    <!-- OS Selection -->
+                    <div class="config-group">
+                        <label class="config-label">
+                            <span class="label-title">1. Выберите операционную систему</span>
+                            <span class="label-hint">Установка 1-клик или собственный ISO</span>
+                        </label>
+                        <div class="os-grid">
+                            <button class="os-btn active" data-os="ubuntu">
+                                <div class="os-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+                                </div>
+                                <div class="os-info">
+                                    <span class="os-name">Ubuntu</span>
+                                    <span class="os-ver">24.04 / 22.04 LTS</span>
+                                </div>
+                            </button>
+                            <button class="os-btn" data-os="debian">
+                                <div class="os-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2"><path d="M12 22C6.5 22 2 17.5 2 12S6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z"/><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+                                </div>
+                                <div class="os-info">
+                                    <span class="os-name">Debian</span>
+                                    <span class="os-ver">12 Bookworm</span>
+                                </div>
+                            </button>
+                            <button class="os-btn" data-os="almalinux">
+                                <div class="os-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A86FF" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                </div>
+                                <div class="os-info">
+                                    <span class="os-name">AlmaLinux</span>
+                                    <span class="os-ver">9.4 Enterprise</span>
+                                </div>
+                            </button>
+                            <button class="os-btn" data-os="windows">
+                                <div class="os-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00C8FF" stroke-width="2"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg>
+                                </div>
+                                <div class="os-info">
+                                    <span class="os-name">Windows Server</span>
+                                    <span class="os-ver">2022 Standard</span>
+                                </div>
+                            </button>
+                            <button class="os-btn" data-os="custom">
+                                <div class="os-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9D4EDD" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+                                </div>
+                                <div class="os-info">
+                                    <span class="os-name">Custom ISO</span>
+                                    <span class="os-ver">Свой образ</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- CPU Slider -->
+                    <div class="config-group">
+                        <div class="slider-header">
+                            <label class="config-label">
+                                <span class="label-title">Процессор (vCPU AMD EPYC™ 9004)</span>
+                                <span class="label-hint">Выделенные ядра 3.7-4.4 ГГц</span>
+                            </label>
+                            <div class="slider-val-display" id="cpuValueDisplay">2 Ядра</div>
+                        </div>
+                        <input type="range" class="custom-range" id="cpuSlider" min="1" max="64" step="1" value="2">
+                        <div class="range-marks">
+                            <span>1 vCPU</span>
+                            <span>4 vCPU</span>
+                            <span>16 vCPU</span>
+                            <span>32 vCPU</span>
+                            <span>64 vCPU</span>
+                        </div>
+                    </div>
+
+                    <!-- RAM Slider -->
+                    <div class="config-group">
+                        <div class="slider-header">
+                            <label class="config-label">
+                                <span class="label-title">Оперативная память (RAM DDR5 ECC)</span>
+                                <span class="label-hint">Защита от сбоев памяти</span>
+                            </label>
+                            <div class="slider-val-display" id="ramValueDisplay">4 GB</div>
+                        </div>
+                        <input type="range" class="custom-range" id="ramSlider" min="1" max="256" step="1" value="4">
+                        <div class="range-marks">
+                            <span>1 GB</span>
+                            <span>16 GB</span>
+                            <span>64 GB</span>
+                            <span>128 GB</span>
+                            <span>256 GB</span>
+                        </div>
+                    </div>
+
+                    <!-- Storage Slider -->
+                    <div class="config-group">
+                        <div class="slider-header">
+                            <label class="config-label">
+                                <span class="label-title">Дисковое пространство (Enterprise NVMe PCIe 4.0)</span>
+                                <span class="label-hint">Скорость до 7000 МБ/с, RAID-10</span>
+                            </label>
+                            <div class="slider-val-display" id="diskValueDisplay">60 GB NVMe</div>
+                        </div>
+                        <input type="range" class="custom-range" id="diskSlider" min="20" max="4000" step="10" value="60">
+                        <div class="range-marks">
+                            <span>20 GB</span>
+                            <span>500 GB</span>
+                            <span>1500 GB</span>
+                            <span>3000 GB</span>
+                            <span>4000 GB</span>
+                        </div>
+                    </div>
+
+                    <!-- Datacenter Location Selector -->
+                    <div class="config-group">
+                        <label class="config-label">
+                            <span class="label-title">Локация дата-центра</span>
+                            <span class="label-hint">Выберите серверную площадку для минимального пинга</span>
+                        </label>
+                        <div class="location-grid">
+                            <div class="loc-card active" data-loc="de" data-ping="18">
+                                <span class="flag">🇩🇪</span>
+                                <div class="loc-details">
+                                    <span class="loc-country">Германия</span>
+                                    <span class="loc-city">Франкфурт</span>
+                                </div>
+                                <span class="ping-badge">~18ms</span>
+                            </div>
+                            <div class="loc-card" data-loc="fi" data-ping="14">
+                                <span class="flag">🇫🇮</span>
+                                <div class="loc-details">
+                                    <span class="loc-country">Финляндия</span>
+                                    <span class="loc-city">Хельсинки</span>
+                                </div>
+                                <span class="ping-badge">~14ms</span>
+                            </div>
+                            <div class="loc-card" data-loc="nl" data-ping="22">
+                                <span class="flag">🇳🇱</span>
+                                <div class="loc-details">
+                                    <span class="loc-country">Нидерланды</span>
+                                    <span class="loc-city">Амстердам</span>
+                                </div>
+                                <span class="ping-badge">~22ms</span>
+                            </div>
+                            <div class="loc-card" data-loc="us" data-ping="85">
+                                <span class="flag">🇺🇸</span>
+                                <div class="loc-details">
+                                    <span class="loc-country">США</span>
+                                    <span class="loc-city">Вирджиния</span>
+                                </div>
+                                <span class="ping-badge">~85ms</span>
+                            </div>
+                            <div class="loc-card" data-loc="sg" data-ping="135">
+                                <span class="flag">🇸🇬</span>
+                                <div class="loc-details">
+                                    <span class="loc-country">Сингапур</span>
+                                    <span class="loc-city">Сингапур</span>
+                                </div>
+                                <span class="ping-badge">~135ms</span>
+                            </div>
+                            <div class="loc-card" data-loc="kz" data-ping="5">
+                                <span class="flag">🇰🇿</span>
+                                <div class="loc-details">
+                                    <span class="loc-country">Казахстан</span>
+                                    <span class="loc-city">Алматы</span>
+                                </div>
+                                <span class="ping-badge">~5ms</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Options -->
+                    <div class="config-group">
+                        <label class="config-label">
+                            <span class="label-title">Дополнительные опции</span>
+                        </label>
+                        <div class="addons-grid">
+                            <label class="addon-checkbox">
+                                <input type="checkbox" id="addonBackup" checked>
+                                <span class="checkmark"></span>
+                                <div class="addon-text">
+                                    <span class="addon-name">Ежедневный бэкап (Snapshots)</span>
+                                    <span class="addon-price">+$2/мес</span>
+                                </div>
+                            </label>
+                            <label class="addon-checkbox">
+                                <input type="checkbox" id="addonIp">
+                                <span class="checkmark"></span>
+                                <div class="addon-text">
+                                    <span class="addon-name">Дополнительный IPv4 адрес</span>
+                                    <span class="addon-price">+$2.5/мес</span>
+                                </div>
+                            </label>
+                            <label class="addon-checkbox">
+                                <input type="checkbox" id="addonPort10g" checked>
+                                <span class="checkmark"></span>
+                                <div class="addon-text">
+                                    <span class="addon-name">Порт 10 Гбит/с Unmetered</span>
+                                    <span class="addon-price">Бесплатно</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Config Summary Box (Right Pane) -->
+                <div class="config-right">
+                    <div class="summary-box">
+                        <div class="summary-header">
+                            <h3>Ваша конфигурация</h3>
+                            <span class="badge-live">Live calc</span>
+                        </div>
+
+                        <div class="summary-specs">
+                            <div class="spec-line">
+                                <span class="spec-label">Процессор:</span>
+                                <span class="spec-val" id="sumCpu">2 vCPU (AMD EPYC™)</span>
+                            </div>
+                            <div class="spec-line">
+                                <span class="spec-label">Оперативная память:</span>
+                                <span class="spec-val" id="sumRam">4 GB DDR5 ECC</span>
+                            </div>
+                            <div class="spec-line">
+                                <span class="spec-label">Накопитель:</span>
+                                <span class="spec-val" id="sumDisk">60 GB Enterprise NVMe</span>
+                            </div>
+                            <div class="spec-line">
+                                <span class="spec-label">Локация:</span>
+                                <span class="spec-val" id="sumLoc">🇩🇪 Германия (Франкфурт)</span>
+                            </div>
+                            <div class="spec-line">
+                                <span class="spec-label">ОС:</span>
+                                <span class="spec-val" id="sumOs">Ubuntu 24.04 LTS</span>
+                            </div>
+                            <div class="spec-line">
+                                <span class="spec-label">Сеть & DDoS:</span>
+                                <span class="spec-val">10 Гбит/с + L3/L4 DDoS Guard</span>
+                            </div>
+                        </div>
+
+                        <div class="billing-cycle-toggle">
+                            <button class="cycle-btn active" data-cycle="monthly">Оплата помесячно</button>
+                            <button class="cycle-btn" data-cycle="yearly">
+                                Оплата за год
+                                <span class="discount-pill">-20% Скидка</span>
+                            </button>
+                        </div>
+
+                        <div class="price-container">
+                            <div class="price-main">
+                                <span class="currency-symbol" id="calcCurrencySymbol">$</span>
+                                <span class="price-val" id="calcTotalPrice">12.00</span>
+                                <span class="price-period" id="calcPeriod">/мес</span>
+                            </div>
+                            <div class="price-hourly" id="calcHourlyPrice">
+                                ~$0.016 / час
+                            </div>
+                        </div>
+
+                        <div class="summary-features">
+                            <div class="feat-item">✓ Без установочной платы (Setup $0)</div>
+                            <div class="feat-item">✓ Мгновенная активация за 90 сек</div>
+                            <div class="feat-item">✓ Полный Root-доступ + KVM Console</div>
+                        </div>
+
+                        <button class="btn btn-primary btn-block btn-lg glow-effect order-config-btn" onclick="openOrderWithConfig()">
+                            <span>Создать сервер сейчас</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+
+                        <p class="summary-footnote">
+                            🔒 Отмена в любой момент. 14 дней гарантия возврата денег без лишних вопросов.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ready Tariffs Section -->
+    <section class="section tariffs-section" id="tariffs">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">ГОТОВЫЕ СБОРКИ</div>
+                <h2 class="section-title">Популярные тарифные планы</h2>
+                <p class="section-subtitle">Оптимально собранные конфигурации для быстрой покупки в один клик без долгих настроек.</p>
+            </div>
+
+            <div class="tariffs-grid">
+                <!-- Tariff 1: Starter -->
+                <div class="tariff-card">
+                    <div class="tariff-header">
+                        <span class="tariff-badge">Старт</span>
+                        <h3 class="tariff-name">VPS Starter</h3>
+                        <p class="tariff-desc">Идеально для Telegram-ботов, небольших сайтов и скриптов.</p>
+                    </div>
+                    <div class="tariff-price">
+                        <span class="t-currency">$</span><span class="t-val" data-base-usd="5">5</span><span class="t-period">/мес</span>
+                    </div>
+                    <ul class="tariff-specs">
+                        <li><strong>1 vCPU</strong> AMD EPYC™</li>
+                        <li><strong>2 GB</strong> RAM DDR5</li>
+                        <li><strong>30 GB</strong> NVMe PCIe 4.0</li>
+                        <li><strong>1 Гбит/с</strong> Канал (Unmetered)</li>
+                        <li>Бесплатная защита от DDoS</li>
+                        <li>1x IPv4 + 1x /64 IPv6</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block" onclick="orderPrebuilt('VPS Starter', 5, '1 vCPU / 2 GB RAM / 30 GB NVMe')">Выбрать тариф</button>
+                </div>
+
+                <!-- Tariff 2: Pro (Popular) -->
+                <div class="tariff-card popular">
+                    <div class="popular-ribbon">
+                        <span>ХИТ ПРОДАЖ</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#040912" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                    </div>
+                    <div class="tariff-header">
+                        <span class="tariff-badge accent">Разработка & Бизнес</span>
+                        <h3 class="tariff-name">VPS Pro</h3>
+                        <p class="tariff-desc">Отлично под реактивные web-приложения, Docker и интернет-магазины.</p>
+                    </div>
+                    <div class="tariff-price">
+                        <span class="t-currency">$</span><span class="t-val" data-base-usd="15">15</span><span class="t-period">/мес</span>
+                    </div>
+                    <ul class="tariff-specs">
+                        <li><strong>4 vCPU</strong> AMD EPYC™ (Boost 4.4 GHz)</li>
+                        <li><strong>8 GB</strong> RAM DDR5 ECC</li>
+                        <li><strong>120 GB</strong> Enterprise NVMe</li>
+                        <li><strong>10 Гбит/с</strong> Канал (Unmetered)</li>
+                        <li>Защита от DDoS до 2 Тбит/с</li>
+                        <li>Ежедневный автобэкап включен</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block glow-effect" onclick="orderPrebuilt('VPS Pro', 15, '4 vCPU / 8 GB RAM / 120 GB NVMe')">Выбрать тариф</button>
+                </div>
+
+                <!-- Tariff 3: Enterprise -->
+                <div class="tariff-card">
+                    <div class="tariff-header">
+                        <span class="tariff-badge">Highload</span>
+                        <h3 class="tariff-name">VPS Enterprise</h3>
+                        <p class="tariff-desc">Для нагруженных баз данных MySQL/PostgreSQL и микросервисов.</p>
+                    </div>
+                    <div class="tariff-price">
+                        <span class="t-currency">$</span><span class="t-val" data-base-usd="45">45</span><span class="t-period">/мес</span>
+                    </div>
+                    <ul class="tariff-specs">
+                        <li><strong>8 vCPU</strong> AMD EPYC™ Dedicated</li>
+                        <li><strong>32 GB</strong> RAM DDR5 ECC</li>
+                        <li><strong>300 GB</strong> Enterprise NVMe RAID-10</li>
+                        <li><strong>10 Гбит/с</strong> Гарантированный канал</li>
+                        <li>Приоритетный SLA саппорт (5 мин)</li>
+                        <li>Бесплатный перенос данных</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block" onclick="orderPrebuilt('VPS Enterprise', 45, '8 vCPU / 32 GB RAM / 300 GB NVMe')">Выбрать тариф</button>
+                </div>
+
+                <!-- Tariff 4: Bare Metal Dedicated -->
+                <div class="tariff-card dedicated">
+                    <div class="tariff-header">
+                        <span class="tariff-badge gold">Bare Metal</span>
+                        <h3 class="tariff-name">EPYC Dedicated</h3>
+                        <p class="tariff-desc">Выделенный физический сервер. Никаких соседей, 100% ресурсов ваши.</p>
+                    </div>
+                    <div class="tariff-price">
+                        <span class="t-currency">$</span><span class="t-val" data-base-usd="130">130</span><span class="t-period">/мес</span>
+                    </div>
+                    <ul class="tariff-specs">
+                        <li><strong>16 Cores / 32 Threads</strong> AMD EPYC 9124</li>
+                        <li><strong>64 GB</strong> DDR5 REG ECC</li>
+                        <li><strong>2x 1.92 TB</strong> NVMe Datacenter Edition</li>
+                        <li><strong>10 Гбит/с</strong> Выделенный порт</li>
+                        <li>Аппаратный IPMI / KVM out-of-band</li>
+                        <li>Индивидуальный сетап & BGP</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block" onclick="orderPrebuilt('EPYC Dedicated', 130, '16 Cores / 64 GB RAM / 2x1.92TB NVMe')">Заказать Dedicated</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hardware & Tech Specs Section -->
+    <section class="section hardware-section" id="hardware">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">ТЕХНИЧЕСКИЙ СТЭК</div>
+                <h2 class="section-title">Железо без маркетинговой «воды»</h2>
+                <p class="section-subtitle">Инженеры и админы ценили и ценят факты. Вот на чем строятся ноды TopServer:</p>
+            </div>
+
+            <div class="hardware-grid">
+                <div class="hw-card">
+                    <div class="hw-icon-container glow-cyan">
+                        <svg class="hw-svg-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                            <rect x="9" y="9" width="6" height="6"></rect>
+                            <line x1="9" y1="1" x2="9" y2="4"></line>
+                            <line x1="15" y1="1" x2="15" y2="4"></line>
+                            <line x1="9" y1="20" x2="9" y2="23"></line>
+                            <line x1="15" y1="20" x2="15" y2="23"></line>
+                            <line x1="20" y1="9" x2="23" y2="9"></line>
+                            <line x1="20" y1="15" x2="23" y2="15"></line>
+                            <line x1="1" y1="9" x2="4" y2="9"></line>
+                            <line x1="1" y1="15" x2="4" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3>AMD EPYC™ 9004 CPUs</h3>
+                    <p>Серверные процессоры нового поколения Zen 4. Базовая частота 3.7 ГГц, Boost до 4.4 ГГц. Максимальная однопоточная и многопоточная производительность.</p>
+                    <div class="hw-tech-tag">`sysbench cpu run: 45,000+ ops`</div>
+                </div>
+
+                <div class="hw-card">
+                    <div class="hw-icon-container glow-green">
+                        <svg class="hw-svg-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="12" x2="2" y2="12"></line>
+                            <path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+                            <line x1="6" y1="16" x2="6.01" y2="16"></line>
+                            <line x1="10" y1="16" x2="10.01" y2="16"></line>
+                        </svg>
+                    </div>
+                    <h3>Enterprise PCIe 4.0 NVMe</h3>
+                    <p>Только корпоративные накопители Samsung & Micron в массивах RAID 10 с аппаратными контроллерами. Скорость чтения до 7000 МБ/с и IOPS до 800,000.</p>
+                    <div class="hw-tech-tag">`fio randread: 780,000 IOPS`</div>
+                </div>
+
+                <div class="hw-card">
+                    <div class="hw-icon-container glow-cyan">
+                        <svg class="hw-svg-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <path d="M12 8v4"></path>
+                            <path d="M12 16h.01"></path>
+                        </svg>
+                    </div>
+                    <h3>Аппаратная Anti-DDoS защита</h3>
+                    <p>Фильтрация L3/L4/L7 атак в реальном времени с помощью комплексов Corero и Arbor. Пропускная способность очистки до 2 Тбит/с без задержек для клиентов.</p>
+                    <div class="hw-tech-tag">`Mitigation SLA: &lt; 1 sec`</div>
+                </div>
+
+                <div class="hw-card">
+                    <div class="hw-icon-container glow-blue">
+                        <svg class="hw-svg-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3A86FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Сеть 10 Гбит/с & BGP</h3>
+                    <p>Резервируемые каналы с прямосвязанными Tier-1 провайдерами (Telia, Cogent, NTT, Lumen). Минимальные маршруты пинга и отсутствие лимитов трафика.</p>
+                    <div class="hw-tech-tag">`Port: 10 Gbps Full Duplex`</div>
+                </div>
+            </div>
+
+            <!-- Interactive Terminal Benchmark Simulator -->
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="terminal-title">root@topserver-node-42:~ # sysbench & fio benchmark</div>
+                </div>
+                <div class="terminal-body" id="terminalBody">
+                    <div class="term-line"><span class="t-green">root@topserver-node-42:~#</span> fio --name=random-write --ioengine=libaio --rw=randwrite --bs=4k --numjobs=1 --size=4G --time_based --runtime=10</div>
+                    <div class="term-line t-muted">Jobs: 1 (f=1): [w(1)][100.0%][w=3120MiB/s][w=798.5k IOPS]</div>
+                    <div class="term-line t-cyan">clat (usec): min=2, max=412, avg=8.45, stdev=3.12</div>
+                    <div class="term-line"><span class="t-green">root@topserver-node-42:~#</span> sysbench --test=cpu --cpu-max-prime=20000 run</div>
+                    <div class="term-line t-white">CPU speed: events per second: 18,492.41 (Single thread boost 4.4GHz)</div>
+                    <div class="term-line"><span class="t-green">root@topserver-node-42:~#</span> iperf3 -c speedtest.topserver.net -P 4</div>
+                    <div class="term-line t-green">[SUM] 0.00-10.00 sec  11.4 GBytes  9.79 Gbits/sec  sender</div>
+                    <div class="term-line prompt-line"><span class="t-green">root@topserver-node-42:~#</span> <span class="blinking-cursor">_</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Guarantees & Features -->
+    <section class="section guarantees-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">НАДЁЖНОСТЬ</div>
+                <h2 class="section-title">Гарантии, за которые мы отвечаем кошельком</h2>
+                <p class="section-subtitle">Ваш бизнес не должен простаивать из-за проблем хостинга. Мы фиксируем гарантии в официальном SLA.</p>
+            </div>
+
+            <div class="guarantees-grid">
+                <div class="g-item">
+                    <div class="g-icon-svg glow-green">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+                    </div>
+                    <h3>99.9% Uptime SLA</h3>
+                    <p>Если доступность сервера падает ниже 99.9% в месяц, мы компенсируем 10-кратную стоимость времени простоя на ваш баланс.</p>
+                </div>
+                <div class="g-item">
+                    <div class="g-icon-svg glow-cyan">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </div>
+                    <h3>Автоматический запуск</h3>
+                    <p>Никаких звонков от менеджеров и ручных проверок. Оплатили → через 90 секунд получаете root-пароль и доступ в Telegram/Email.</p>
+                </div>
+                <div class="g-item">
+                    <div class="g-icon-svg glow-purple">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#9D4EDD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                    </div>
+                    <h3>Автоматические снимки</h3>
+                    <p>Ежедневное создание точных снимков дисков (Snapshots). Восстановление поврежденной ОС или базы данных в один клик.</p>
+                </div>
+                <div class="g-item">
+                    <div class="g-icon-svg glow-blue">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3A86FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                    </div>
+                    <h3>Техподдержка 24/7/365</h3>
+                    <p>Инженеры 2-й и 3-й линии всегда на дежурстве. Среднее время первого ответа в тикетах составляет всего 7 минут.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Datacenters & Latency Map -->
+    <section class="section datacenters-section" id="datacenters">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">ГЕОГРАФИЯ СЕРВЕРОВ</div>
+                <h2 class="section-title">Дата-центры по всему миру</h2>
+                <p class="section-subtitle">Серверы расположены в географически распределенных дата-центрах стандарта Tier III / Tier IV.</p>
+            </div>
+
+            <div class="dc-container">
+                <div class="dc-list">
+                    <div class="dc-card">
+                        <div class="dc-flag">🇩🇪</div>
+                        <div class="dc-info">
+                            <h4>Франкфурт, Германия</h4>
+                            <p>Equinix FR2 / Tier IV • Прямое подключение к DE-CIX</p>
+                        </div>
+                        <div class="dc-status"><span class="dot-green"></span> Online (0.1ms node)</div>
+                    </div>
+                    <div class="dc-card">
+                        <div class="dc-flag">🇫🇮</div>
+                        <div class="dc-info">
+                            <h4>Хельсинки, Финляндия</h4>
+                            <p>Hetzner DC Park • Минимальный пинг до СНГ и Балтии</p>
+                        </div>
+                        <div class="dc-status"><span class="dot-green"></span> Online (0.2ms node)</div>
+                    </div>
+                    <div class="dc-card">
+                        <div class="dc-flag">🇳🇱</div>
+                        <div class="dc-info">
+                            <h4>Амстердам, Нидерланды</h4>
+                            <p>Interxion AMS8 • Хаб абузоустойчивости и скоростных каналов</p>
+                        </div>
+                        <div class="dc-status"><span class="dot-green"></span> Online (0.1ms node)</div>
+                    </div>
+                    <div class="dc-card">
+                        <div class="dc-flag">🇺🇸</div>
+                        <div class="dc-info">
+                            <h4>Эшберн (VA), США</h4>
+                            <p>Digital Realty • Сердце американского интернет-трафика</p>
+                        </div>
+                        <div class="dc-status"><span class="dot-green"></span> Online (0.3ms node)</div>
+                    </div>
+                    <div class="dc-card">
+                        <div class="dc-flag">🇰🇿</div>
+                        <div class="dc-info">
+                            <h4>Алматы, Казахстан</h4>
+                            <p>Kazakhtelecom DC Tier III • Локальный пинг 2-5ms по ЦА</p>
+                        </div>
+                        <div class="dc-status"><span class="dot-green"></span> Online (0.2ms node)</div>
+                    </div>
+                </div>
+
+                <!-- Ping Tester Tool -->
+                <div class="ping-tool-box" id="ping-test">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2" style="vertical-align: text-bottom; margin-right: 6px;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        <span>Живой тест задержки (Ping Test)</span>
+                    </h3>
+                    <p>Проверьте качество связи от вашей сети до наших серверов прямо сейчас:</p>
+
+                    <button class="btn btn-primary btn-block glow-effect" id="runPingBtn" onclick="startPingTest()">
+                        <span>Запустить тест пинга для всех узлов</span>
+                    </button>
+
+                    <div class="ping-results-grid" id="pingResultsGrid">
+                        <div class="ping-res-item">
+                            <span>🇩🇪 Франкфурт</span>
+                            <strong class="res-val" id="pingDE">-- ms</strong>
+                        </div>
+                        <div class="ping-res-item">
+                            <span>🇫🇮 Хельсинки</span>
+                            <strong class="res-val" id="pingFI">-- ms</strong>
+                        </div>
+                        <div class="ping-res-item">
+                            <span>🇳🇱 Амстердам</span>
+                            <strong class="res-val" id="pingNL">-- ms</strong>
+                        </div>
+                        <div class="ping-res-item">
+                            <span>🇺🇸 США (Вирджиния)</span>
+                            <strong class="res-val" id="pingUS">-- ms</strong>
+                        </div>
+                        <div class="ping-res-item">
+                            <span>🇰🇿 Алматы</span>
+                            <strong class="res-val" id="pingKZ">-- ms</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Honest Comparison Table -->
+    <section class="section comparison-section" id="comparison">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">ЧЕСТНЫЙ СРАВНИТЕЛЬНЫЙ АНАЛИЗ</div>
+                <h2 class="section-title">TopServer против других провайдеров</h2>
+                <p class="section-subtitle">Сравните факты. Мы не режем частоты процессора и не прячем доплаты за сетевой трафик.</p>
+            </div>
+
+            <div class="table-responsive">
+                <table class="comp-table">
+                    <thead>
+                        <tr>
+                            <th>Параметр / Характеристика</th>
+                            <th class="highlight-col">
+                                <span class="table-brand-title">TopServer</span>
+                                <svg class="inline-rocket-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"/></svg>
+                            </th>
+                            <th>Обычный VPS хостинг</th>
+                            <th>Облачные гиганты</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Тип процессора</td>
+                            <td class="highlight-col"><strong>AMD EPYC™ 9004 (до 4.4 ГГц)</strong></td>
+                            <td>Старые Xeon E5 / Gold</td>
+                            <td>Виртуализированные vCPU</td>
+                        </tr>
+                        <tr>
+                            <td>Тип дисковой системы</td>
+                            <td class="highlight-col"><strong>Enterprise NVMe PCIe 4.0 (RAID 10)</strong></td>
+                            <td>Обычный SATA SSD / HDD</td>
+                            <td>EBS / Network Storage (платно)</td>
+                        </tr>
+                        <tr>
+                            <td>Скорость порта сети</td>
+                            <td class="highlight-col"><strong>10 Гбит/с Unmetered</strong></td>
+                            <td>100 Мбит/с - 1 Гбит/с</td>
+                            <td>Оплата за каждый ГБ трафика</td>
+                        </tr>
+                        <tr>
+                            <td>Защита от DDoS атак</td>
+                            <td class="highlight-col"><span class="badge-check">✓ Включена (до 2 Тбит/с)</span></td>
+                            <td>❌ Оплата отдельно или бан IP</td>
+                            <td>❌ Дорогая опция Shield</td>
+                        </tr>
+                        <tr>
+                            <td>Активация сервера</td>
+                            <td class="highlight-col"><strong>Автоматически (&lt; 90 сек)</strong></td>
+                            <td>От 30 мин до 24 часов</td>
+                            <td>Автоматически</td>
+                        </tr>
+                        <tr>
+                            <td>Оверселлинг (Перепродажа)</td>
+                            <td class="highlight-col"><strong>0% (Честные выделенные ядра)</strong></td>
+                            <td>Высокий (соседи лагают)</td>
+                            <td>Зависит от типа инстанса</td>
+                        </tr>
+                        <tr>
+                            <td>Средняя цена за 4vCPU / 8GB</td>
+                            <td class="highlight-col"><strong class="t-cyan">$15 / мес</strong></td>
+                            <td>$25 - $35 / мес</td>
+                            <td>$60+ / мес + трафик</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-time Uptime Status & Verified Reviews -->
+    <section class="section status-reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">ЖИВАЯ СТАТИСТИКА И ОТЗЫВЫ</div>
+                <h2 class="section-title">Прозрачность и репутация</h2>
+                <p class="section-subtitle">Живой статус серверных нод вызовeт больше доверия, чем любые рекламные лозунги.</p>
+            </div>
+
+            <!-- Live Uptime Bar Widget -->
+            <div class="status-widget-card">
+                <div class="status-widget-header">
+                    <div>
+                        <h3>Состояние инфраструктуры TopServer</h3>
+                        <span class="t-muted">Мониторинг обновляется каждые 10 секунд</span>
+                    </div>
+                    <div class="status-pill-ok">
+                        <span class="pulse-dot"></span> 99.99% Система стабильна
+                    </div>
+                </div>
+
+                <div class="uptime-bars">
+                    <div class="uptime-bar-label">История аптайма за последние 90 дней:</div>
+                    <div class="bars-flex" id="uptimeBarsFlex">
+                        <!-- JS injects 90 green status bars -->
+                    </div>
+                    <div class="uptime-footer">
+                        <span>90 дней назад</span>
+                        <span class="t-cyan">0 инцидентов недоступности</span>
+                        <span>Сегодня</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Verified Reviews Grid -->
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="author-avatar">АВ</div>
+                        <div class="author-info">
+                            <h4>Александр Воронин</h4>
+                            <span class="author-role">Lead DevOps, Fintech App</span>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        «Перевели 40 сервисов с AWS на VPS Pro в TopServer. Сэкономили $1400 в месяц на сетевом трафике, а диски NVMe выдают на 40% более высокий IOPS в Postgres. Активация нод действительно мгновенная через API.»
+                    </p>
+                    <div class="review-rating">⭐⭐⭐⭐⭐ <span>5.0</span></div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="author-avatar">МК</div>
+                        <div class="author-info">
+                            <h4>Максим Ковальчук</h4>
+                            <span class="author-role">Основатель WebStudio-Pro</span>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        «Держим тут около 80 сайтов клиентов. За полтора года ноль упавших серверов. Когда на один из клиентских магазинов прилетела SYN-flood атака на 120 Гбит/с, DDoS Guard отсек всё за 2 секунды. Клиенты даже не заметили.»
+                    </p>
+                    <div class="review-rating">⭐⭐⭐⭐⭐ <span>5.0</span></div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="author-avatar">ДН</div>
+                        <div class="author-info">
+                            <h4>Денис Нестеров</h4>
+                            <span class="author-role">Fullstack Разработчик</span>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        «Конфигуратор — просто пушка. Можно взять именно 2 ядра и 16 Гб RAM под ресурсоемкий кеш Redis без переплаты за лишние CPU. Поддержка в чате отвечает живым инженером за 3 минуты.»
+                    </p>
+                    <div class="review-rating">⭐⭐⭐⭐⭐ <span>5.0</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support 24/7 & FAQ Section -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">ОСТАЛИСЬ ВОПРОСЫ?</div>
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Как быстро вы зайдёте и активируете мой сервер после оплаты?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Вся инфраструктура полностью автоматизирована. После успешной оплаты образ операционной системы разворачивается автоматически за 60-90 секунд. Доступы (IP адрес, root-пароль и SSH-ключи) сразу отправляются на вашу почту и отображаются в личном кабинете.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Помогаете ли вы с бесплатным переносом сайтов от другого хостинга?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да! Наша служба технической поддержки бесплатно перенесёт ваши сайты, базы данных и настройки от любого другого провайдера без простоя ваших проектов.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какое сетевое оборудование и защита от DDoS используется?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Мы используем собственные очистительные комплексы на базе оборудования Corero и Arbor Networks. Защита L3/L4 фильтрует любые всплески трафика до 2 Тбит/с автоматически и включена во все тарифы по умолчанию.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Могу ли я изменить конфигурацию (апгрейд CPU/RAM) в процессе работы?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да, вы можете бесшовно увеличить количество vCPU, RAM и объем NVMe диска прямо из личного кабинета в 1 клик без перезаписи ваших данных.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="cta-banner-section">
+        <div class="container">
+            <div class="cta-card text-center">
+                <h2>Готовы запустить ваш высокоскоростной сервер?</h2>
+                <p>Зарегистрируйтесь сейчас и получите мгновенный доступ к личной панели управления.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-lg glow-effect open-billing-btn" onclick="openBillingModal()">
+                        <span>Зарегистрироваться и выбрать сервер</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <div class="logo">
+                    <span class="logo-text">Top<span class="accent-text">Server</span></span>
+                </div>
+                <p class="footer-desc">
+                    Высокоскоростная серверная инфраструктура на базе процессоров AMD EPYC™ 9004 и NVMe накопителей.
+                </p>
+                <div class="copyright">© 2026 TopServer Cloud Infrastructure Inc. Все права защищены.</div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Продукты</h4>
+                <ul>
+                    <li><a href="#configurator">VPS/VDS Конфигуратор</a></li>
+                    <li><a href="#tariffs">Выделенные Серверы</a></li>
+                    <li><a href="#hardware">NVMe Storage Cloud</a></li>
+                    <li><a href="#datacenters">Защита от DDoS</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Инфраструктура</h4>
+                <ul>
+                    <li><a href="#datacenters">Дата-центры</a></li>
+                    <li><a href="#ping-test">Проверка пинга</a></li>
+                    <li><a href="#reviews">Статус серверов (Uptime)</a></li>
+                    <li><a href="#hardware">Бенчмарки железа</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Клиентам</h4>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="openBillingModal()">Личный кабинет</a></li>
+                    <li><a href="#comparison">Сравнение цен</a></li>
+                    <li><a href="#faq">База знаний (Docs)</a></li>
+                    <li><a href="javascript:void(0)" onclick="openBillingModal('support')">Техподдержка 24/7</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Billing & Registration Modal Simulator -->
+    <div class="modal-overlay" id="billingModal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeBillingModal()">×</button>
+            <div class="modal-header">
+                <div class="modal-logo">Top<span class="accent-text">Server</span> Billing</div>
+                <h3 id="modalTitle">Регистрация в личном кабинете</h3>
+                <p id="modalSubtitle">Мгновенный доступ к управлению сервером</p>
+            </div>
+
+            <div class="modal-body">
+                <!-- Selected Config Preview Pill if ordered via calculator -->
+                <div class="modal-config-preview" id="modalConfigPreview" style="display: none;">
+                    <div class="preview-title">Выбранная конфигурация:</div>
+                    <div class="preview-details" id="modalConfigDetails">2 vCPU / 4 GB RAM / 60 GB NVMe</div>
+                    <div class="preview-price" id="modalConfigPrice">$12.00 / мес</div>
+                </div>
+
+                <form id="authForm" onsubmit="handleAuthSubmit(event)">
+                    <div class="form-group">
+                        <label for="emailInput">Email адрес (Логин):</label>
+                        <input type="email" id="emailInput" class="form-control" placeholder="dev@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passwordInput">Пароль:</label>
+                        <input type="password" id="passwordInput" class="form-control" placeholder="••••••••••••" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Способ оплаты:</label>
+                        <div class="payment-methods">
+                            <label class="pay-option active">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span class="pay-opt-text">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                                    <span>Карта / СБП</span>
+                                </span>
+                            </label>
+                            <label class="pay-option">
+                                <input type="radio" name="payment" value="crypto">
+                                <span class="pay-opt-text">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF66" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M9 9h6M9 15h6"/></svg>
+                                    <span>Crypto (USDT/BTC)</span>
+                                </span>
+                            </label>
+                            <label class="pay-option">
+                                <input type="radio" name="payment" value="invoice">
+                                <span class="pay-opt-text">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3A86FF" stroke-width="2"><path d="M14 2H6a2 2 0 0 1-2 2v16a2 2 0 0 1 2 2h12a2 2 0 0 1-2 2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span>Безнал (Юрлица)</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-lg glow-effect" id="submitAuthBtn">
+                        <span>Зарегистрироваться и переехать в Billing</span>
+                    </button>
+                </form>
+
+                <!-- Processing Animation State -->
+                <div class="provisioning-state" id="provisioningState" style="display: none;">
+                    <div class="spinner"></div>
+                    <h4 id="provStatusText">Создание учетной записи и генерация ключей...</h4>
+                    <div class="prov-progress-bar">
+                        <div class="prov-progress-fill" id="provProgressFill"></div>
+                    </div>
+                    <p class="t-muted" id="provSubText">Инициализация KVM узла в дата-центре Франкфурт...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
